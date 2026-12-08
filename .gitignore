@@ -1,0 +1,4 @@
+*.stl
+*.3mf
+!examples/*.stl
+.DS_Store
