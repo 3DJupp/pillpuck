@@ -4,7 +4,11 @@
 
 A parametric 3D-printable puck for round pill bottles with an NFC tag inside. Put the bottle in it (or slip it over the lid), tap your phone after taking your meds, and let your phone or smart home keep track.
 
-![pillpuck previews](images/overview.png)
+![pillpuck with NFC tag](images/photo_tag.jpg)
+
+| On the bottle | Empty | Renders |
+|---|---|---|
+| ![on bottle](images/photo_on_bottle.jpg) | ![empty](images/photo_empty.jpg) | ![renders](images/overview.png) |
 
 ## Features
 
@@ -16,6 +20,11 @@ A parametric 3D-printable puck for round pill bottles with an NFC tag inside. Pu
 - Label on the side wall (default "Taken?", any text or none)
 - Symbol: capsule, pill or none, raised or engraved
 - No brand names or drug names on the part, so it stays discreet on a shelf
+
+## Bill of materials
+
+- 1× NFC sticker tag, 25 mm, NTAG213 or NTAG215, e.g. [these on Amazon](https://link.amazon/B0dj5cAQH) or the Bambu Lab 25 mm NFC tags
+- ~10 g filament (PLA or PETG)
 
 ## Quick start
 
@@ -33,7 +42,7 @@ A parametric 3D-printable puck for round pill bottles with an NFC tag inside. Pu
 | Base 40 mm bottle | Bottle with 40 mm body, stands in the puck |
 | Cap 39 mm lid (12 mm high) | Push-and-turn child-proof lid, 39 mm × 12 mm, rim 9 mm so it stays clear of the bottle |
 
-Ready STLs for both are in `examples/`. Measure your own bottle anyway, sizes vary.
+Ready STLs for both are in `examples/`, plus `pillpuck_base_cap_H2D.3mf`, a Bambu Studio project with both plates (H2D, PETG). Measure your own bottle anyway, sizes vary.
 
 In cap mode a snug fit lets you push and turn the lid through the cap, a loose one means you take the cap off first. Tune `clearance` to taste.
 
