@@ -23,8 +23,12 @@ A parametric 3D-printable puck for round pill bottles with an NFC tag inside. Pu
 
 ## Bill of materials
 
-- 1× NFC sticker tag, 25 mm, NTAG213 or NTAG215, e.g. [these on Amazon](https://link.amazon/B0dj5cAQH) or the Bambu Lab 25 mm NFC tags
-- PLA or PETG filament
+| Part | Qty | Notes |
+|---|---|---|
+| NFC sticker tag, 25 mm, NTAG213/215 | 1 | [Bambu Lab NFC Tag Sticker XD001](https://eu.store.bambulab.com/products/nfc-tag-sticker) or [generic tags on Amazon](https://link.amazon/B0dj5cAQH). Up to 0.6 mm thick for the default pocket |
+| PLA or PETG filament | | Print profile in `examples/` uses PETG on an H2D |
+
+Thicker tags (e.g. Bambu XD002 with adhesive) need a deeper pocket: raise `nfc_depth`.
 
 ## Quick start
 
