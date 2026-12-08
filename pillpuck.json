@@ -1,0 +1,17 @@
+{
+    "fileFormatVersion": "1",
+    "parameterSets": {
+        "Base 40 mm bottle": {
+            "mode": "base",
+            "bottle_diameter": "40",
+            "clearance": "0.3",
+            "rim_height": "12"
+        },
+        "Cap 39 mm lid (12 mm high)": {
+            "mode": "cap",
+            "bottle_diameter": "39",
+            "clearance": "0.4",
+            "rim_height": "9"
+        }
+    }
+}

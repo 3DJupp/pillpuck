@@ -24,6 +24,19 @@ A parametric 3D-printable puck for round pill bottles with an NFC tag inside. Pu
 3. Set `bottle_diameter`, pick `mode`, adjust the label, export STL.
 4. Print, put in the NFC tag, done.
 
+## Presets
+
+`pillpuck.json` holds ready-made parameter sets (OpenSCAD: Customizer panel, dropdown at the top):
+
+| Preset | Fits |
+|---|---|
+| Base 40 mm bottle | Bottle with 40 mm body, stands in the puck |
+| Cap 39 mm lid (12 mm high) | Push-and-turn child-proof lid, 39 mm × 12 mm, rim 9 mm so it stays clear of the bottle |
+
+Ready STLs for both are in `examples/`. Measure your own bottle anyway, sizes vary.
+
+In cap mode a snug fit lets you push and turn the lid through the cap, a loose one means you take the cap off first. Tune `clearance` to taste.
+
 ## Parameters
 
 | Parameter | Default | Notes |
